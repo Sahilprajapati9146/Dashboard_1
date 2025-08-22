@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+    }
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+    }
+    .stat {
+      flex: 1;
+    }
+    .stat h2 {
+      margin: 10px 0 5px;
+      font-size: 22px;
+      color: #333;
+    }
+    .stat p {
+      color: gray;
+      font-size: 14px;
+    }
+    .chart {
+      height: 200px;
+      background: linear-gradient(135deg, #e0e7ff, #ede9fe);
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #555;
+      font-weight: bold;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      background: #f9fafb;
+      padding: 12px;
+      margin-bottom: 8px;
+      border-radius: 8px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #4f46e5;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #4338ca;
+    }
+  </style>
+</head>
+<body>
+  <h1>📊 Social Media Dashboard</h1>
+  
+  <div class="dashboard">
+    <!-- Stats -->
+    <div class="card stats">
+      <div class="stat">
+        <h2>12.5K</h2>
+        <p>Followers</p>
+      </div>
+      <div class="stat">
+        <h2>8.2K</h2>
+        <p>Likes</p>
+      </div>
+      <div class="stat">
+        <h2>32.4K</h2>
+        <p>Impressions</p>
+      </div>
+      <div class="stat">
+        <h2>1.1K</h2>
+        <p>Shares</p>
+      </div>
+    </div>
+
+  
+    <div class="card">
+      <h3>Weekly Engagement</h3>
+      <div class="chart">[Line Chart Placeholder]</div>
+    </div>
+
+    
+    <div class="card">
+      <h3>Audience by Platform</h3>
+      <div class="chart">[Pie Chart Placeholder]</div>
+    </div>
+
+    
+    <div class="card">
+      <h3>Recent Posts</h3>
+      <ul>
+        <li>📸 New product launch - <strong>1.2K Likes</strong></li>
+        <li>💬 Engagement campaign - <strong>850 Comments</strong></li>
+        <li>🎥 Reels on tips - <strong>5.4K Views</strong></li>
+      </ul>
+      <button>View All</button>
+    </div>
+  </div>
+</body>
+</html>
